@@ -1,0 +1,33 @@
+NAME: T. D. ABEYDEERA
+INDEX NUMBER: 24000035
+EMAIL: T.D.ABEYDEERA@GMAIL.COM
+
+
+I have tested my code in the terminal. I have used the sample test cases given in the assignment and 
+tried some of my inputs to further clarify how it handles different inputs and things. The output given
+from my code is identical to what was given in the assignment explanation document.
+
+
+HOW TO EXECUTE THE PROGRAM.
+METHOD 01
+1. Open the terminal and change the current directory to BST directory.
+2. Compile the program using the command: gcc bst.c 
+3. Run the program: ./a.out
+
+METHOD 02
+1. Same as METHOD 01
+2. Compile the program by typing: makefile
+3. Run the program: ./bst
+4. To remove the compiled executable files, type: make clean
+
+
+Instead of directly reading from the file and creating the nodes, I have saved them to an integer array.
+If we are to do any modifications with the values, it would be easy to refer from it for the time being.
+
+When finding the height of the BST, I ran through all the paths from the root to the leaf and saved the value
+in a integer array. The reason is, by implementing it in this method, I think it would be easy to understand
+the quality of the BST. For example lets think the maximum height and the minimum heights are different in a gap
+more than 2, then the tree is not in a properly spreaded manner. Because if the tree is spreaded properly, the
+max height and min height should be +1 and -1 from the average. We can easily compare this from the values
+in the array.
+Therefore I think saving the heights in the array would be very helpful.
