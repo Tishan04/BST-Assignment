@@ -3,7 +3,6 @@
 
 //assumed that the maximum number of nodes will be 100
 #define MAX_PRODUCTS 100
-
 int input_nodes[MAX_PRODUCTS];
 
 //structure to define the nodes of the BST
